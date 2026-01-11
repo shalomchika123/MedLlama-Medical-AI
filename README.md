@@ -1,4 +1,4 @@
-# 🏥 MedLlama: Fine-Tuned Medical Consultant AI
+# 🏥 MedLlama: Fine-Tuned Ai medical assistant
 
 **MedLlama** is a specialized Large Language Model (LLM) fine-tuned to assist with clinical diagnosis and treatment planning. Built on **Llama-3-8B** and trained on a **curated dataset of synthetic medical instructions** using **Unsloth** for efficient LoRA adaptation.
 
